@@ -234,6 +234,6 @@ When a contract ends and the buyer still needs the work, it has to buy it again.
 
 ## Cite and license
 
-Labweave. *Government contracts for laboratory services in the US and Europe* [Data set]. https://github.com/founden-bot/government-lab-contracts
+Labweave. *Government contracts for laboratory services in the US and Europe* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25548335](https://doi.org/10.5281/zenodo.25548335)
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The facts come from USAspending.gov (US government data) and TED (© European Union, reuse allowed with the source named). Labweave is not connected to either.
