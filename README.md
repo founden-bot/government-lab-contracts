@@ -2,7 +2,7 @@
 
 Public bodies buy a lot of lab work: genetic testing, sequencing, pathology, toxicology, animal studies, sample storage. The contracts are public, but the records mix them with instruments, reagents, staff and software, and describe them in shorthand. This dataset holds only the ones where an outside laboratory does the work, each read one by one and described in plain English, in the United States and Europe.
 
-**Last export: 2026-12-23** · 432 contracts that end within a year · 49 open now · 1,071 already awarded
+**Last export: 2026-12-25** · 432 contracts that end within a year · 60 open now · 1,071 already awarded
 
 | File | What it holds |
 |---|---|
@@ -12,7 +12,7 @@ Public bodies buy a lot of lab work: genetic testing, sequencing, pathology, tox
 
 ## Contracts that end within 6 months
 
-When a contract ends and the buyer still needs the work, it has to buy it again. The 369 US contracts that end within a year are worth $2.0 billion so far. These 151 end first, the rest are in the data files and [on Labweave](https://labweave.co/labs/contracts/ending).
+When a contract ends and the buyer still needs the work, it has to buy it again. The 369 US contracts that end within a year are worth $2.0 billion so far. These 152 end first, the rest are in the data files and [on Labweave](https://labweave.co/labs/contracts/ending).
 
 ### Clinical and diagnostic testing
 
@@ -113,6 +113,7 @@ When a contract ends and the buyer still needs the work, it has to buy it again.
 | [Genomics library preparation and sequencing](https://labweave.co/labs/contracts/ending/CONT_IDV_36C24121D0019_3600) | Department of Veterans Affairs | Yale University | 2027-05-14 | $4,322,593 |
 | [Next generation sequencing services](https://labweave.co/labs/contracts/ending/CONT_AWD_75N98026P00650_7529_-NONE-_-NONE-) | National Institutes of Health | Genomic Testing Cooperative, Lca | 2027-06-04 | $216,000 |
 | [Whole genome sequencing of sickle cell patient samples](https://labweave.co/labs/contracts/ending/CONT_AWD_75N98026P00649_7529_-NONE-_-NONE-) | National Institutes of Health | The Broad Institute Inc | 2027-06-04 | $156,250 |
+| [DNA sequencing for a university](https://labweave.co/labs/contracts/ending/TED-476412-2026) | Philipps-Universität Marburg, Germany | Life & Brain GmbH | about 2027-06 | €224,571 |
 
 ### Drug discovery and toxicology
 
@@ -236,4 +237,4 @@ When a contract ends and the buyer still needs the work, it has to buy it again.
 
 Labweave. *Government contracts for laboratory services in the US and Europe* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25548335](https://doi.org/10.5281/zenodo.25548335)
 
-The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The facts come from USAspending.gov (US government data) and TED (© European Union, reuse allowed with the source named). Labweave is not connected to either.
+The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The facts come from USAspending.gov (US government data) and TED (© European Union, reuse allowed with the source named). Names of US companies on records from before 4 April 2022 come from Dun & Bradstreet (D&B). Labweave is not connected to them.
