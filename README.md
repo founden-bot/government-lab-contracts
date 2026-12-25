@@ -238,3 +238,10 @@ When a contract ends and the buyer still needs the work, it has to buy it again.
 Labweave. *Government contracts for laboratory services in the US and Europe* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25548335](https://doi.org/10.5281/zenodo.25548335)
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The facts come from USAspending.gov (US government data) and TED (© European Union, reuse allowed with the source named). Names of US companies on records from before 4 April 2022 come from Dun & Bradstreet (D&B). Labweave is not connected to them.
+
+## Related Labweave open data and registries
+
+- [Compare labs across 44 experiments (pricing, turnaround, accepted samples)](https://labweave.co/labs/compare)
+- [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
+- [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
+- [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
