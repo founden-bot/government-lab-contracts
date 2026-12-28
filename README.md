@@ -2,7 +2,7 @@
 
 Public bodies buy a lot of lab work: genetic testing, sequencing, pathology, toxicology, animal studies, sample storage. The contracts are public, but the records mix them with instruments, reagents, staff and software, and describe them in shorthand. This dataset holds only the ones where an outside laboratory does the work, each read one by one and described in plain English, in the United States and Europe.
 
-**Last export: 2026-12-25** · 432 contracts that end within a year · 60 open now · 1,071 already awarded
+**Last export: 2026-12-28** · 431 contracts that end within a year · 61 open now · 1,071 already awarded
 
 | File | What it holds |
 |---|---|
@@ -12,13 +12,12 @@ Public bodies buy a lot of lab work: genetic testing, sequencing, pathology, tox
 
 ## Contracts that end within 6 months
 
-When a contract ends and the buyer still needs the work, it has to buy it again. The 369 US contracts that end within a year are worth $2.0 billion so far. These 152 end first, the rest are in the data files and [on Labweave](https://labweave.co/labs/contracts/ending).
+When a contract ends and the buyer still needs the work, it has to buy it again. The 368 US contracts that end within a year are worth $2.0 billion so far. These 154 end first, the rest are in the data files and [on Labweave](https://labweave.co/labs/contracts/ending).
 
 ### Clinical and diagnostic testing
 
 | Work | Buyer | Lab that has it | Ends | Amount |
 |---|---|---|---|---|
-| [Tumor and normal genomic testing](https://labweave.co/labs/contracts/ending/CONT_IDV_36C10G22D0004_3600) | Department of Veterans Affairs | Tempus AI Inc | 2027-01-27 | $27,547,262 |
 | [Reference laboratory testing](https://labweave.co/labs/contracts/ending/CONT_IDV_75N90022D00004_7529) | National Institutes of Health | Mayo Collaborative Services Inc | 2027-01-31 | $28,297,528 |
 | [Reference laboratory testing](https://labweave.co/labs/contracts/ending/CONT_AWD_36C25025F0723_3600_36F79720D0079_3600) | Department of Veterans Affairs | ARUP Laboratories Inc | 2027-01-31 | $2,058,553 |
 | [Outside laboratory tests for a hospital](https://labweave.co/labs/contracts/ending/TED-485491-2026) | Groupement Hospitalier de Territoire d'Eure-et-Loir, France | Eurofins Biomnis | 2027-01-31 | €1,575,000 |
@@ -90,6 +89,7 @@ When a contract ends and the buyer still needs the work, it has to buy it again.
 | [Laboratory tests for drugs of abuse](https://labweave.co/labs/contracts/ending/TED-413150-2024) | HUS-yhtymä, Finland | SYNLAB Suomi Oy | about 2027-06 | €11,500,000 |
 | [Quantifying drugs of abuse in biological samples](https://labweave.co/labs/contracts/ending/CONT_AWD_75N95024C00014_7529_-NONE-_-NONE-) | National Institutes of Health | University of Utah | 2027-06-13 | $782,637 |
 | [STAT reference laboratory testing](https://labweave.co/labs/contracts/ending/CONT_AWD_36C26226P1103_3600_-NONE-_-NONE-) | Department of Veterans Affairs | Sonora Quest Laboratories LLC | 2027-06-21 | $150,543 |
+| [Medical laboratory tests for a children's hospital](https://labweave.co/labs/contracts/ending/TED-465117-2026) | Spitalul Clinic de Urgenta pentru Copii "Grigore Alexandrescu", Romania | Centrul Medical Unirea | about 2027-06 | 3,912,332 RON |
 
 ### Sequencing and genotyping
 
@@ -114,6 +114,7 @@ When a contract ends and the buyer still needs the work, it has to buy it again.
 | [Next generation sequencing services](https://labweave.co/labs/contracts/ending/CONT_AWD_75N98026P00650_7529_-NONE-_-NONE-) | National Institutes of Health | Genomic Testing Cooperative, Lca | 2027-06-04 | $216,000 |
 | [Whole genome sequencing of sickle cell patient samples](https://labweave.co/labs/contracts/ending/CONT_AWD_75N98026P00649_7529_-NONE-_-NONE-) | National Institutes of Health | The Broad Institute Inc | 2027-06-04 | $156,250 |
 | [DNA sequencing for a university](https://labweave.co/labs/contracts/ending/TED-476412-2026) | Philipps-Universität Marburg, Germany | Life & Brain GmbH | about 2027-06 | €224,571 |
+| [Mouse genotyping services](https://labweave.co/labs/contracts/ending/CONT_AWD_75N98026P00880_7529_-NONE-_-NONE-) | National Institutes of Health | Transnetyx Inc | 2027-06-27 | $40,000 |
 
 ### Drug discovery and toxicology
 
@@ -201,6 +202,7 @@ When a contract ends and the buyer still needs the work, it has to buy it again.
 | [Postmortem brain tissue specimen services](https://labweave.co/labs/contracts/ending/CONT_AWD_36C24E26P0012_3600_-NONE-_-NONE-) | Department of Veterans Affairs | Research Foundation for Mental Hygiene Inc | 2027-04-21 | $113,050 |
 | [Tissue culture and biobanking shared resource](https://labweave.co/labs/contracts/ending/CONT_AWD_75N92023P00164_7529_-NONE-_-NONE-) | National Institutes of Health | Georgetown University | 2027-05-01 | $173,951 |
 | [Postmortem brain tissue samples](https://labweave.co/labs/contracts/ending/CONT_AWD_36C24126P0627_3600_-NONE-_-NONE-) | Department of Veterans Affairs | University of Pittsburgh | 2027-05-31 | $192,000 |
+| [Biospecimen core resource for a cancer biobank](https://labweave.co/labs/contracts/ending/CONT_IDV_75N91022D00008_7529) | National Institutes of Health | Van Andel Research Institute | 2027-06-27 | $7,912,119 |
 
 ### Cell lines and cell therapy
 
@@ -238,25 +240,3 @@ When a contract ends and the buyer still needs the work, it has to buy it again.
 Labweave. *Government contracts for laboratory services in the US and Europe* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25548335](https://doi.org/10.5281/zenodo.25548335)
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The facts come from USAspending.gov (US government data) and TED (© European Union, reuse allowed with the source named). Names of US companies on records from before 4 April 2022 come from Dun & Bradstreet (D&B). Labweave is not connected to them.
-
-## Related Labweave open data and registries
-
-- [Compare labs across 44 experiments (pricing, turnaround, accepted samples)](https://labweave.co/labs/compare)
-- [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
-- [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
-- [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
-
-## AI Experiment Validation Planner & Python/R CLI
-
-Turn an AI prediction or computational biology finding into an ordered wet-lab validation plan matched to 226 US and European commercial CROs and university core facilities with published indicative prices, typical turnarounds, and quote links:
-
-- Interactive web planner (free, no account): https://labweave.co/labs/plan
-- Python CLI, R client, Google Colab notebook & keyless MCP server (MIT): https://github.com/founden-bot/labweave-mcp
-- Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans for saved plans, Word/Excel grant exports, and read-only lab share links: https://labweave.co/pricing#plans
-
-
-## Commercial CRO Directory & Free Referral Terms (Q1 2027)
-
-- Compare all 306 verified US & European commercial CROs (published pricing indications, turnaround, GLP/GMP/ISO standards, mutual-consent quote matching): https://labweave.co/labs/commercial?utm_source=github
-- Open CSV & JSON dataset (CC BY 4.0, Zenodo v2): https://doi.org/10.5281/zenodo.25668798
-- Commercial labs and CROs: join Labweave free, non-exclusive referral terms (pay only on projects you win): https://labweave.co/labs/for-providers?utm_source=github

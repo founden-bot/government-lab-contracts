@@ -76,7 +76,7 @@
   "language": "English",
   "source": "SAM.gov",
   "record": "36C24227R0003",
-  "official_notice": "https://sam.gov/workspace/contract/opp/ddb49240084944668c79ab66818ed429/view",
+  "official_notice": "https://sam.gov/workspace/contract/opp/90dd5d4f600c40a59a9b4747406cb449/view",
   "labweave_page": "https://labweave.co/labs/contracts/reference-esoteric-testing-va-albany"
  },
  {
@@ -124,7 +124,7 @@
   "language": "English",
   "source": "SAM.gov",
   "record": "FA860127Q0026",
-  "official_notice": "https://sam.gov/workspace/contract/opp/bf480f24df504779b59c9f12610382a7/view",
+  "official_notice": "https://sam.gov/workspace/contract/opp/f21cde40b7784235bd14400be3abd3ed/view",
   "labweave_page": "https://labweave.co/labs/contracts/environmental-dna-sequencing-air-force"
  },
  {
@@ -270,6 +270,22 @@
   "record": "36C25526R0066_1",
   "official_notice": "https://sam.gov/workspace/contract/opp/557e6b6a5fa949f0b7a5ececae35bcdb/view",
   "labweave_page": "https://labweave.co/labs/contracts/referral-lab-va-leavenworth"
+ },
+ {
+  "work": "Countywide clinical laboratory testing",
+  "kinds_of_work": "Clinical and diagnostic testing",
+  "stage": "Open for offers",
+  "last_day": "2027-01-11",
+  "value": "USD 4.7 million per year estimated for countywide services",
+  "length": "Up to 5 years",
+  "volume": "",
+  "buyer": "San Bernardino County",
+  "place": "San Bernardino, California, United States",
+  "language": "",
+  "source": "Buyer",
+  "record": "AGENCY27-PURC-6554",
+  "official_notice": "https://epro.sbcounty.gov/bso/external/bidDetail.sda?docId=AGENCY27-PURC-6554&external=true&parentUrl=close",
+  "labweave_page": "https://labweave.co/labs/contracts/countywide-clinical-laboratory-testing-san-bernardino"
  },
  {
   "work": "Genotyping of mouse samples, on call",
@@ -540,7 +556,7 @@
   "language": "English",
   "source": "SAM.gov",
   "record": "DARPA-PA-27-02",
-  "official_notice": "https://sam.gov/workspace/contract/opp/b7e9f763758c406f8f8c95968a82c700/view",
+  "official_notice": "https://sam.gov/workspace/contract/opp/117b58c6013f4ed0b3d40b08f776e603/view",
   "labweave_page": "https://labweave.co/labs/contracts/protein-palace-darpa"
  },
  {

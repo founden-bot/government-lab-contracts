@@ -1,27 +1,5 @@
 [
  {
-  "work": "Tumor and normal genomic testing",
-  "kind_of_work": "Clinical and diagnostic testing",
-  "ends": "2027-01-27",
-  "end_is": "stated in the record",
-  "held_by": "Tempus AI Inc",
-  "held_since": "2022-01-28",
-  "labs_that_share_it": "1",
-  "amount": "27547262",
-  "currency": "USD",
-  "amount_means": "committed so far",
-  "offers_last_time": "5",
-  "asked_other_labs": "",
-  "small_businesses_only": "",
-  "can_be_extended_until": "",
-  "buyer": "Department of Veterans Affairs",
-  "country": "United States",
-  "source": "USAspending",
-  "record": "36C10G22D0004",
-  "labweave_page": "https://labweave.co/labs/contracts/ending/CONT_IDV_36C10G22D0004_3600",
-  "official_record": "https://www.usaspending.gov/award/CONT_IDV_36C10G22D0004_3600"
- },
- {
   "work": "Exome and gene panel sequencing for a hospital",
   "kind_of_work": "Sequencing and genotyping",
   "ends": "2027-01-28",
