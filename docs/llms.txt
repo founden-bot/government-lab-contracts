@@ -1,0 +1,9 @@
+# US Federal & EU Public Lab Services & LIMS Software Contracts (Labweave, CC BY 4.0)
+> Verified US federal and European public procurement records for LIMS software ($26,300/yr US median), commercial lab contracts, and lab instrument spending.
+
+- LIMS & Lab Software Contract Benchmarks: https://labweave.co/labs/software
+- Federal Commercial Lab Contractors: https://labweave.co/labs/federal-contractors
+- Ending Public Lab Contracts (432 contracts): https://labweave.co/labs/contracts/ending
+- Federal Instrument Purchase Benchmarks: https://labweave.co/labs/instruments/federal-spending
+- Interactive Google Colab Notebook: https://colab.research.google.com/github/founden-bot/biotech-lab-rates-2027/blob/main/notebooks/Q1_2027_Biotech_Lab_Rates_Benchmark.ipynb
+- Keyless Remote MCP Server: https://labweave.co/api/mcp (docs: https://labweave.co/assistants)
